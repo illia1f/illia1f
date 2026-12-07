@@ -1,6 +1,4 @@
-# Illia Filippov
-
-I'm a software engineer at Rossmann SDP in Łódź, Poland. I build .NET services and React/TypeScript front ends for internal logistics apps.
+Full-stack software engineer. I build libraries, dev tools, integration services, dashboards, and sites that stay up.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/illia1f)
 [![Follow on GitHub](https://img.shields.io/github/followers/illia1f?style=flat-square&logo=github&label=Follow&color=181717)](https://github.com/illia1f)
@@ -24,13 +22,6 @@ I'm a software engineer at Rossmann SDP in Łódź, Poland. I build .NET service
 
 - **[Claude Code statusline](https://gist.github.com/illia1f/d38ca810d7ce10315498ded0871a7240)** · Progress bar, Git branch, and project info.
 - **[Claude Dangerous Mode](https://gist.github.com/illia1f/c18bad01cdc388f5f32628e3674018cd)** · Setup and a Windows PowerShell alias.
-
-## Tech stack
-
-- **.NET** · C#, ASP.NET Core, Blazor, xUnit, NuGet
-- **Web** · TypeScript, React, Next.js, TanStack, Tailwind, Node.js
-- **Tooling** · GitHub Actions, Docker, Vercel, Railway, Claude Code
-- **Practice** · [LeetCode solutions](https://github.com/illia1f/leetcode-solutions)
 
 <details>
 <summary><strong>Early projects (2018–2022)</strong></summary>
